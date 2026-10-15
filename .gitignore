@@ -6,3 +6,4 @@ venv/
 __pycache__/
 *.pyc
 app.zip
+practice/wrong-commit/test-config.txt
