@@ -7,3 +7,4 @@ __pycache__/
 *.pyc
 app.zip
 practice/wrong-commit/test-config.txt
+.pytest_cache/
